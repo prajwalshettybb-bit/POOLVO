@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>POOLVO | Official Website</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #080808;
+  color: white;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 8%;
+  background: #111;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: bold;
+  color: #d4af37;
+  letter-spacing: 3px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.hero {
+  min-height: 75vh;
+  padding: 100px 8%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: linear-gradient(120deg, #080808, #29200c);
+}
+
+.hero h1 {
+  font-size: clamp(42px, 7vw, 75px);
+}
+
+.hero span {
+  color: #d4af37;
+}
+
+.hero p {
+  margin: 20px 0;
+  color: #ccc;
+  max-width: 550px;
+  line-height: 1.8;
+}
+
+.btn {
+  display: inline-block;
+  background: #d4af37;
+  color: black;
+  padding: 14px 25px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  width: fit-content;
+}
+
+section {
+  padding: 70px 8%;
+}
+
+h2 {
+  color: #d4af37;
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+.about p {
+  color: #ccc;
+  line-height: 1.8;
+}
+
+.services {
+  background: #151515;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  padding: 30px;
+  background: #242424;
+  border: 1px solid #57451b;
+  border-radius: 8px;
+}
+
+.card h3 {
+  color: #d4af37;
+  margin-bottom: 15px;
+}
+
+.card p {
+  color: #ccc;
+}
+
+.contact {
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #111;
+  color: #aaa;
+}
+
+@media(max-width:600px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+  nav a {
+    margin: 0 7px;
+    font-size: 13px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">POOLVO.</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>WELCOME TO <span>POOLVO</span></h1>
+  <p>
+    Innovation. Quality. Excellence.
+    Discover a better business experience
+    with POOLVO.
+  </p>
+  <a href="#contact" class="btn">CONTACT US</a>
+</section>
+
+<section class="about" id="about">
+  <h2>About POOLVO</h2>
+  <p>
+    Welcome to POOLVO. We are building a
+    professional brand focused on quality,
+    innovation and customer satisfaction.
+    Our goal is to deliver value and create
+    lasting business relationships.
+  </p>
+</section>
+
+<section class="services" id="services">
+  <h2>Our Services</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Service One</h3>
+      <p>Describe your first business service here.</p>
+    </div>
+    <div class="card">
+      <h3>Service Two</h3>
+      <p>Describe your second business service here.</p>
+    </div>
+    <div class="card">
+      <h3>Service Three</h3>
+      <p>Describe your third business service here.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Contact POOLVO</h2>
+  <p>Let's build something great together.</p>
+  <br>
+  <a href="mailto:prajwalshettybb@gmail.com" class="btn">
+    Email Us
+  </a>
+</section>
+
+<footer>
+  © 2026 POOLVO. All Rights Reserved.
+</footer>
+
+</body>
+</html>
