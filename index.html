@@ -1,291 +1,136 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>POOLVO | Official Website</title>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: 'Segoe UI', Arial, sans-serif;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      background-color: #ffffff;
-      color: #000000;
-      line-height: 1.6;
-    }
-
-    /* Navigation Bar */
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 20px 8%;
-      background-color: #ffffff;
-      border-bottom: 1px solid #e5e5e5;
-    }
-
-    .logo {
-      font-size: 1.5rem;
-      font-weight: 800;
-      letter-spacing: 1px;
-      color: #000000;
-      text-decoration: none;
-    }
-
-    nav {
-      display: flex;
-      gap: 28px;
-    }
-
-    nav a {
-      text-decoration: none;
-      color: #000000;
-      font-weight: 500;
-      font-size: 0.95rem;
-      transition: opacity 0.2s ease;
-    }
-
-    nav a:hover {
-      opacity: 0.6;
-    }
-
-    /* Hero Section */
-    .hero {
-      min-height: 85vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: flex-start;
-      padding: 0 8%;
-      background-color: #ffffff;
-    }
-
-    .hero h1 {
-      font-size: clamp(2.5rem, 5vw, 4rem);
-      font-weight: 800;
-      letter-spacing: -1px;
-      margin-bottom: 16px;
-      color: #000000;
-    }
-
-    .hero p {
-      font-size: 1.15rem;
-      color: #444444;
-      max-width: 560px;
-      margin-bottom: 32px;
-    }
-
-    /* Buttons */
-    .btn-group {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-      justify-content: center;
-    }
-
-    .btn {
-      display: inline-block;
-      background-color: #000000;
-      color: #ffffff;
-      border: 2px solid #000000;
-      padding: 12px 28px;
-      border-radius: 6px;
-      font-weight: 600;
-      font-size: 0.95rem;
-      text-decoration: none;
-      transition: background-color 0.2s ease, color 0.2s ease;
-    }
-
-    .btn:hover {
-      background-color: #ffffff;
-      color: #000000;
-    }
-
-    .btn-outline {
-      background-color: #ffffff;
-      color: #000000;
-      border: 2px solid #000000;
-    }
-
-    .btn-outline:hover {
-      background-color: #000000;
-      color: #ffffff;
-    }
-
-    /* About Section */
-    .about {
-      padding: 90px 8%;
-      background-color: #f5f5f5;
-      border-top: 1px solid #e5e5e5;
-      border-bottom: 1px solid #e5e5e5;
-    }
-
-    .about h2,
-    .services h2,
-    .contact h2 {
-      font-size: 2rem;
-      font-weight: 700;
-      margin-bottom: 16px;
-      color: #000000;
-    }
-
-    .about p {
-      max-width: 720px;
-      color: #333333;
-      font-size: 1.05rem;
-    }
-
-    /* Services Section */
-    .services {
-      padding: 90px 8%;
-      background-color: #ffffff;
-    }
-
-    .services-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 24px;
-      margin-top: 32px;
-    }
-
-    .card {
-      background-color: #ffffff;
-      border: 1px solid #d4d4d4;
-      border-radius: 8px;
-      padding: 32px 24px;
-      transition: border-color 0.2s ease, transform 0.2s ease;
-    }
-
-    .card:hover {
-      border-color: #000000;
-      transform: translateY(-3px);
-    }
-
-    .card h3 {
-      font-size: 1.25rem;
-      margin-bottom: 12px;
-      color: #000000;
-    }
-
-    .card p {
-      color: #444444;
-      font-size: 0.95rem;
-    }
-
-    /* Contact Section */
-    .contact {
-      padding: 90px 8%;
-      background-color: #f5f5f5;
-      border-top: 1px solid #e5e5e5;
-      text-align: center;
-    }
-
-    .contact p {
-      color: #333333;
-      font-size: 1.05rem;
-      margin-bottom: 28px;
-    }
-
-    /* Footer */
-    footer {
-      padding: 28px 8%;
-      text-align: center;
-      background-color: #ffffff;
-      border-top: 1px solid #e5e5e5;
-      color: #555555;
-      font-size: 0.9rem;
-    }
-
-    /* Mobile Adjustments */
-    @media (max-width: 640px) {
-      header {
-        flex-direction: column;
-        gap: 12px;
-        padding: 16px 6%;
-      }
-
-      nav {
-        gap: 18px;
-      }
-
-      .hero {
-        min-height: 75vh;
-        padding: 40px 6%;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>POOLVO | Online Shopping</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f5f7f6;color:#17211c}
+header{background:white;padding:17px 6%;display:flex;align-items:center;justify-content:space-between;gap:20px;position:sticky;top:0;z-index:10;box-shadow:0 2px 10px #00000010}
+.logo{font-size:29px;font-weight:900;color:#08a957}
+.search{display:flex;flex:1;max-width:550px}
+.search input{width:100%;padding:13px;border:1px solid #ddd;border-radius:8px 0 0 8px;font-size:15px}
+.search button,.green{background:#08ad59;color:white;border:0;padding:13px 20px;border-radius:0 8px 8px 0;cursor:pointer}
+.cart{border:0;background:#e9f8ef;padding:12px 16px;border-radius:8px;font-weight:bold;cursor:pointer}
+nav{background:#087d43;padding:13px 6%;display:flex;gap:25px;overflow:auto;white-space:nowrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+.hero{margin:25px auto;background:linear-gradient(110deg,#073e2a,#0caf60);color:white;border-radius:15px;padding:55px 7%;max-width:1200px}
+.hero h1{font-size:42px;margin-bottom:12px}
+.hero p{font-size:18px;margin-bottom:22px}
+.hero button{background:white;color:#078a4b;padding:13px 24px;border:0;border-radius:7px;font-weight:bold;cursor:pointer}
+main{max-width:1200px;margin:30px auto;padding:0 18px}
+h2{margin:25px 0 18px}
+.categories{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:14px}
+.category{background:white;padding:22px 10px;text-align:center;border-radius:12px;cursor:pointer;border:1px solid #eee}
+.category span{font-size:32px;display:block;margin-bottom:9px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.product{background:white;border-radius:12px;padding:13px;box-shadow:0 2px 10px #0000000b}
+.product img{width:100%;height:180px;object-fit:contain;background:#f7f8f7;border-radius:8px}
+.product h3{font-size:16px;margin:12px 0 7px}
+.price{font-size:20px;font-weight:bold;color:#078c4a}
+.product button{width:100%;margin-top:12px;background:#08a957;color:white;padding:11px;border:0;border-radius:7px;cursor:pointer}
+footer{background:#17251e;color:white;padding:35px 7%;margin-top:45px}
+footer p{margin-top:10px;color:#c9d5ce}
+#cartPanel{display:none;background:white;padding:20px;margin:20px auto;max-width:1200px;border-radius:12px}
+.cartline{padding:10px 0;border-bottom:1px solid #eee}
+#empty{color:#777;padding:15px 0}
+@media(max-width:600px){header{flex-wrap:wrap;padding:13px 4%}.logo{font-size:24px}.search{order:3;max-width:none;flex-basis:100%}.hero{margin:15px;padding:35px 22px}.hero h1{font-size:31px}nav{gap:18px;padding:13px 4%}.products{grid-template-columns:repeat(2,minmax(0,1fr))}.product img{height:125px}.product{padding:9px}.product h3{font-size:14px}}
+</style>
 </head>
 <body>
 
-  <header>
-    <a href="#home" class="logo">POOLVO </a>
-    <nav>
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+<header>
+  <div class="logo">POOLVO</div>
+  <div class="search">
+    <input id="search" placeholder="Search products..." oninput="showProducts()">
+    <button onclick="showProducts()">Search</button>
+  </div>
+  <button class="cart" onclick="toggleCart()">🛒 Cart (<span id="count">0</span>)</button>
+</header>
 
-  <section class="hero" id="home">
-    <h1>WELCOME TO POOLVO</h1>
-    <p>Innovation. Quality. Excellence. Discover a better business experience with POOLVO.</p>
-    <a href="#contact" class="btn">CONTACT US</a>
+<nav>
+  <a href="#home">Home</a>
+  <a href="#categories">Categories</a>
+  <a href="#shop">All Products</a>
+  <a href="#about">About Us</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+  <h1>Welcome to POOLVO!</h1>
+  <p>Everything you need, all in one place.</p>
+  <button onclick="document.getElementById('shop').scrollIntoView()">Shop Now →</button>
+</section>
+
+<main>
+  <h2 id="categories">Shop by Category</h2>
+  <div class="categories">
+    <div class="category" onclick="filterCategory('Electronics')"><span>📱</span>Electronics</div>
+    <div class="category" onclick="filterCategory('Fashion')"><span>👕</span>Fashion</div>
+    <div class="category" onclick="filterCategory('Home')"><span>🏠</span>Home & Living</div>
+    <div class="category" onclick="filterCategory('Beauty')"><span>✨</span>Beauty</div>
+    <div class="category" onclick="filterCategory('Sports')"><span>⚽</span>Sports</div>
+    <div class="category" onclick="filterCategory('Grocery')"><span>🛒</span>Grocery</div>
+  </div>
+
+  <h2 id="shop">Featured Products</h2>
+  <div class="products" id="products"></div>
+
+  <section id="cartPanel">
+    <h2>Your Shopping Cart</h2>
+    <div id="cartItems"></div>
+    <h3 id="total"></h3>
+    <p style="margin-top:12px;color:#666">Demo cart only. Online ordering and payment will be added after connecting the store backend.</p>
+    <button class="green" onclick="alert('Online checkout will be enabled after payment setup.')">Continue to Checkout</button>
   </section>
+</main>
 
-  <section class="about" id="about">
-    <h2>About POOLVO</h2>
-    <p>
-      We focus on delivering clean, reliable, and high-quality business solutions tailored to your goals.
-      Replace this paragraph with a short introduction explaining what POOLVO does and who you serve.
-    </p>
-  </section>
+<footer id="about">
+  <h2>POOLVO</h2>
+  <p>Your online shopping destination. Everything you need, all in one place.</p>
+  <p id="contact">Contact: Add your business email and phone number here.</p>
+  <p>© 2026 POOLVO. All rights reserved.</p>
+</footer>
 
-  <section class="services" id="services">
-    <h2>Our Services</h2>
-    <div class="services-grid">
-      <div class="card">
-        <h3>Service One</h3>
-        <p>Describe your first business service here.</p>
-      </div>
-      <div class="card">
-        <h3>Service Two</h3>
-        <p>Describe your second business service here.</p>
-      </div>
-      <div class="card">
-        <h3>Service Three</h3>
-        <p>Describe your third business service here.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="contact" id="contact">
-    <h2>Contact POOLVO</h2>
-    <p>Let's build something great together.</p>
-    <div class="btn-group">
-      <a href="mailto:prajwalshettybb@gmail.com" class="btn">
-        Email Us: prajwalshettybb@gmail.com
-      </a>
-      <a href="tel:+919164142242" class="btn btn-outline">
-        Call Us: +91 0000000000
-      </a>
-    </div>
-  </section>
-
-  <footer>
-    &copy; 2026 POOLVO All Rights Reserved.
-  </footer>
-
+<script>
+const products=[
+ {name:"Wireless Headphones",category:"Electronics",price:1499,emoji:"🎧"},
+ {name:"Smart Watch",category:"Electronics",price:1999,emoji:"⌚"},
+ {name:"Casual T-Shirt",category:"Fashion",price:599,emoji:"👕"},
+ {name:"Sports Shoes",category:"Fashion",price:1299,emoji:"👟"},
+ {name:"Home Lamp",category:"Home",price:799,emoji:"💡"},
+ {name:"Beauty Essentials",category:"Beauty",price:499,emoji:"🧴"},
+ {name:"Football",category:"Sports",price:699,emoji:"⚽"},
+ {name:"Grocery Pack",category:"Grocery",price:399,emoji:"🛍️"}
+];
+let cart=[];
+let category="All";
+function showProducts(){
+ const term=document.getElementById("search").value.toLowerCase();
+ const filtered=products.filter(p=>(category==="All"||p.category===category)&&p.name.toLowerCase().includes(term));
+ document.getElementById("products").innerHTML=filtered.map((p,i)=>`
+ <div class="product">
+ <div style="height:180px;display:grid;place-items:center;background:#f2f8f4;border-radius:8px;font-size:75px">${p.emoji}</div>
+ <h3>${p.name}</h3><p>${p.category}</p>
+ <p class="price">₹${p.price.toLocaleString("en-IN")}</p>
+ <button onclick="addCart('${p.name}')">Add to Cart</button>
+ </div>`).join("")||"<p>No products found.</p>";
+}
+function filterCategory(c){category=c;document.getElementById("search").value="";showProducts();document.getElementById("shop").scrollIntoView()}
+function addCart(name){cart.push(products.find(p=>p.name===name));document.getElementById("count").textContent=cart.length;alert(name+" added to cart!")}
+function toggleCart(){
+ const panel=document.getElementById("cartPanel");
+ panel.style.display=panel.style.display==="block"?"none":"block";
+ renderCart();
+}
+function renderCart(){
+ document.getElementById("cartItems").innerHTML=cart.length?cart.map((p,i)=>`<div class="cartline">${p.name} — ₹${p.price} <button onclick="removeCart(${i})">Remove</button></div>`).join(""):"<p id='empty'>Your cart is empty.</p>";
+ document.getElementById("total").textContent="Total: ₹"+cart.reduce((s,p)=>s+p.price,0).toLocaleString("en-IN");
+}
+function removeCart(i){cart.splice(i,1);document.getElementById("count").textContent=cart.length;renderCart()}
+showProducts();
+</script>
 </body>
 </html>
