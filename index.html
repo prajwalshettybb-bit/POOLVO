@@ -1,291 +1,562 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>POOLVO | Official Website</title>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: 'Segoe UI', Arial, sans-serif;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>POOLVO | Official Website</title>
 
-    html {
-      scroll-behavior: smooth;
-    }
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
 
-    body {
-      background-color: #ffffff;
-      color: #000000;
-      line-height: 1.6;
-    }
+html { scroll-behavior: smooth; }
 
-    /* Navigation Bar */
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 20px 8%;
-      background-color: #ffffff;
-      border-bottom: 1px solid #e5e5e5;
-    }
+body {
+  background: white;
+  color: black;
+  line-height: 1.6;
+}
 
-    .logo {
-      font-size: 1.5rem;
-      font-weight: 800;
-      letter-spacing: 1px;
-      color: #000000;
-      text-decoration: none;
-    }
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: white;
+  border-bottom: 1px solid #e5e5e5;
+}
 
-    nav {
-      display: flex;
-      gap: 28px;
-    }
+.logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: black;
+  text-decoration: none;
+}
 
-    nav a {
-      text-decoration: none;
-      color: #000000;
-      font-weight: 500;
-      font-size: 0.95rem;
-      transition: opacity 0.2s ease;
-    }
+nav {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
 
-    nav a:hover {
-      opacity: 0.6;
-    }
+nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+}
 
-    /* Hero Section */
-    .hero {
-      min-height: 85vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: flex-start;
-      padding: 0 8%;
-      background-color: #ffffff;
-    }
+nav a:hover { opacity: 0.6; }
 
-    .hero h1 {
-      font-size: clamp(2.5rem, 5vw, 4rem);
-      font-weight: 800;
-      letter-spacing: -1px;
-      margin-bottom: 16px;
-      color: #000000;
-    }
+.hero {
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 0 8%;
+}
 
-    .hero p {
-      font-size: 1.15rem;
-      color: #444444;
-      max-width: 560px;
-      margin-bottom: 32px;
-    }
+.hero h1 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 800;
+  margin-bottom: 16px;
+}
 
-    /* Buttons */
-    .btn-group {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-      justify-content: center;
-    }
+.hero p {
+  font-size: 1.15rem;
+  color: #444;
+  max-width: 560px;
+  margin-bottom: 32px;
+}
 
-    .btn {
-      display: inline-block;
-      background-color: #000000;
-      color: #ffffff;
-      border: 2px solid #000000;
-      padding: 12px 28px;
-      border-radius: 6px;
-      font-weight: 600;
-      font-size: 0.95rem;
-      text-decoration: none;
-      transition: background-color 0.2s ease, color 0.2s ease;
-    }
+.btn {
+  display: inline-block;
+  background: black;
+  color: white;
+  border: 2px solid black;
+  padding: 12px 25px;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
 
-    .btn:hover {
-      background-color: #ffffff;
-      color: #000000;
-    }
+.btn:hover {
+  background: white;
+  color: black;
+}
 
-    .btn-outline {
-      background-color: #ffffff;
-      color: #000000;
-      border: 2px solid #000000;
-    }
+.btn-outline {
+  background: white;
+  color: black;
+}
 
-    .btn-outline:hover {
-      background-color: #000000;
-      color: #ffffff;
-    }
+.about, .services, .contact {
+  padding: 90px 8%;
+}
 
-    /* About Section */
-    .about {
-      padding: 90px 8%;
-      background-color: #f5f5f5;
-      border-top: 1px solid #e5e5e5;
-      border-bottom: 1px solid #e5e5e5;
-    }
+.about, .contact {
+  background: #f5f5f5;
+}
 
-    .about h2,
-    .services h2,
-    .contact h2 {
-      font-size: 2rem;
-      font-weight: 700;
-      margin-bottom: 16px;
-      color: #000000;
-    }
+.about h2, .services h2, .contact h2 {
+  font-size: 2rem;
+  margin-bottom: 16px;
+}
 
-    .about p {
-      max-width: 720px;
-      color: #333333;
-      font-size: 1.05rem;
-    }
+.about p {
+  max-width: 720px;
+  color: #333;
+}
 
-    /* Services Section */
-    .services {
-      padding: 90px 8%;
-      background-color: #ffffff;
-    }
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  margin-top: 32px;
+}
 
-    .services-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 24px;
-      margin-top: 32px;
-    }
+.card {
+  border: 1px solid #d4d4d4;
+  border-radius: 8px;
+  padding: 32px 24px;
+}
 
-    .card {
-      background-color: #ffffff;
-      border: 1px solid #d4d4d4;
-      border-radius: 8px;
-      padding: 32px 24px;
-      transition: border-color 0.2s ease, transform 0.2s ease;
-    }
+.card:hover {
+  border-color: black;
+  transform: translateY(-3px);
+}
 
-    .card:hover {
-      border-color: #000000;
-      transform: translateY(-3px);
-    }
+.contact { text-align: center; }
 
-    .card h3 {
-      font-size: 1.25rem;
-      margin-bottom: 12px;
-      color: #000000;
-    }
+.contact p { margin-bottom: 25px; }
 
-    .card p {
-      color: #444444;
-      font-size: 0.95rem;
-    }
+footer {
+  padding: 28px;
+  text-align: center;
+  border-top: 1px solid #e5e5e5;
+  color: #555;
+}
 
-    /* Contact Section */
-    .contact {
-      padding: 90px 8%;
-      background-color: #f5f5f5;
-      border-top: 1px solid #e5e5e5;
-      text-align: center;
-    }
+/* LOGIN AND REGISTRATION */
 
-    .contact p {
-      color: #333333;
-      font-size: 1.05rem;
-      margin-bottom: 28px;
-    }
+.auth-section {
+  min-height: 80vh;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  padding: 45px 20px;
+  background: #f5f5f5;
+}
 
-    /* Footer */
-    footer {
-      padding: 28px 8%;
-      text-align: center;
-      background-color: #ffffff;
-      border-top: 1px solid #e5e5e5;
-      color: #555555;
-      font-size: 0.9rem;
-    }
+.auth-section.active {
+  display: flex;
+}
 
-    /* Mobile Adjustments */
-    @media (max-width: 640px) {
-      header {
-        flex-direction: column;
-        gap: 12px;
-        padding: 16px 6%;
-      }
+.auth-box {
+  width: 100%;
+  max-width: 430px;
+  padding: 35px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.07);
+}
 
-      nav {
-        gap: 18px;
-      }
+.auth-box h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
 
-      .hero {
-        min-height: 75vh;
-        padding: 40px 6%;
-      }
-    }
-  </style>
+.auth-subtitle {
+  text-align: center;
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.form-group {
+  margin-bottom: 17px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+}
+
+.form-group input:focus {
+  border-color: black;
+}
+
+.password-wrap {
+  position: relative;
+}
+
+.password-wrap input {
+  padding-right: 65px;
+}
+
+.show-password {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.auth-submit {
+  width: 100%;
+  margin-top: 8px;
+  font-size: 16px;
+}
+
+.auth-switch {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.auth-switch a {
+  color: black;
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.forgot {
+  display: block;
+  text-align: right;
+  margin-top: 8px;
+  color: black;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.message {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
+}
+
+@media(max-width: 640px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px 5%;
+  }
+
+  nav {
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+    font-size: 13px;
+  }
+
+  .hero {
+    min-height: 75vh;
+    padding: 40px 6%;
+  }
+
+  .auth-box {
+    padding: 25px 20px;
+  }
+}
+</style>
 </head>
+
 <body>
 
-  <header>
-    <a href="#home" class="logo">POOLVO </a>
-    <nav>
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+<header>
+  <a href="#home" class="logo">POOLVO</a>
 
-  <section class="hero" id="home">
-    <h1>WELCOME TO POOLVO</h1>
-    <p>Innovation. Quality. Excellence. Discover a better business experience with POOLVO.</p>
-    <a href="#contact" class="btn">CONTACT US</a>
-  </section>
+  <nav>
+    <a href="#home" onclick="showHome()">Home</a>
+    <a href="#about" onclick="showHome()">About</a>
+    <a href="#services" onclick="showHome()">Services</a>
+    <a href="#contact" onclick="showHome()">Contact</a>
+    <a href="#login" onclick="showLogin()">Login</a>
+    <a href="#register" class="btn" onclick="showRegister()">Register</a>
+  </nav>
+</header>
 
-  <section class="about" id="about">
-    <h2>About POOLVO</h2>
-    <p>
-      We focus on delivering clean, reliable, and high-quality business solutions tailored to your goals.
-      Replace this paragraph with a short introduction explaining what POOLVO does and who you serve.
+<!-- HOME PAGE -->
+
+<main id="homePage">
+
+<section class="hero" id="home">
+  <h1>WELCOME TO POOLVO</h1>
+  <p>Innovation. Quality. Excellence.
+  Discover a better business experience with POOLVO.</p>
+  <a href="#contact" class="btn">CONTACT US</a>
+</section>
+
+<section class="about" id="about">
+  <h2>About POOLVO</h2>
+  <p>
+    We focus on delivering clean, reliable, and high-quality
+    business solutions tailored to your goals.
+    Replace this paragraph with your business introduction.
+  </p>
+</section>
+
+<section class="services" id="services">
+  <h2>Our Services</h2>
+
+  <div class="services-grid">
+    <div class="card">
+      <h3>Service One</h3>
+      <p>Describe your first business service here.</p>
+    </div>
+
+    <div class="card">
+      <h3>Service Two</h3>
+      <p>Describe your second business service here.</p>
+    </div>
+
+    <div class="card">
+      <h3>Service Three</h3>
+      <p>Describe your third business service here.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Contact POOLVO</h2>
+  <p>Let's build something great together.</p>
+
+  <a href="mailto:prajwalshettybb@gmail.com" class="btn">
+    Email Us
+  </a>
+
+  <a href="tel:+919164142242" class="btn btn-outline">
+    Call Us
+  </a>
+</section>
+
+</main>
+
+<!-- LOGIN PAGE -->
+
+<section class="auth-section" id="loginPage">
+
+  <div class="auth-box">
+
+    <h2>Welcome Back!</h2>
+    <p class="auth-subtitle">Login to your POOLVO account</p>
+
+    <form id="loginForm">
+
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" id="loginEmail"
+        placeholder="Enter your email" required>
+      </div>
+
+      <div class="form-group">
+        <label>Password</label>
+        <div class="password-wrap">
+          <input type="password" id="loginPassword"
+          placeholder="Enter password" required>
+          <button type="button" class="show-password"
+          onclick="togglePassword('loginPassword',this)">
+          Show
+          </button>
+        </div>
+      </div>
+
+      <span class="forgot" onclick="forgotPassword()">
+        Forgot Password?
+      </span>
+
+      <button type="submit" class="btn auth-submit">
+        LOGIN
+      </button>
+
+      <p class="message" id="loginMessage"></p>
+
+    </form>
+
+    <p class="auth-switch">
+      Don't have an account?
+      <a onclick="showRegister()">Create Account</a>
     </p>
-  </section>
 
-  <section class="services" id="services">
-    <h2>Our Services</h2>
-    <div class="services-grid">
-      <div class="card">
-        <h3>Service One</h3>
-        <p>Describe your first business service here.</p>
-      </div>
-      <div class="card">
-        <h3>Service Two</h3>
-        <p>Describe your second business service here.</p>
-      </div>
-      <div class="card">
-        <h3>Service Three</h3>
-        <p>Describe your third business service here.</p>
-      </div>
-    </div>
-  </section>
+  </div>
 
-  <section class="contact" id="contact">
-    <h2>Contact POOLVO</h2>
-    <p>Let's build something great together.</p>
-    <div class="btn-group">
-      <a href="mailto:prajwalshettybb@gmail.com" class="btn">
-        Email Us: prajwalshettybb@gmail.com
-      </a>
-      <a href="tel:+919164142242" class="btn btn-outline">
-        Call Us: +91 0000000000
-      </a>
-    </div>
-  </section>
+</section>
 
-  <footer>
-    &copy; 2026 POOLVO All Rights Reserved.
-  </footer>
+<!-- REGISTRATION PAGE -->
+
+<section class="auth-section" id="registerPage">
+
+  <div class="auth-box">
+
+    <h2>Create Account</h2>
+    <p class="auth-subtitle">Join the POOLVO community</p>
+
+    <form id="registerForm">
+
+      <div class="form-group">
+        <label>Full Name</label>
+        <input type="text" id="fullName"
+        placeholder="Enter your full name" required>
+      </div>
+
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" id="registerEmail"
+        placeholder="Enter your email" required>
+      </div>
+
+      <div class="form-group">
+        <label>Mobile Number</label>
+        <input type="tel" id="mobile"
+        placeholder="Enter 10 digit mobile number"
+        pattern="[0-9]{10}" maxlength="10" required>
+      </div>
+
+      <div class="form-group">
+        <label>Password</label>
+        <div class="password-wrap">
+          <input type="password" id="registerPassword"
+          placeholder="Create password" minlength="8" required>
+          <button type="button" class="show-password"
+          onclick="togglePassword('registerPassword',this)">
+          Show
+          </button>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Confirm Password</label>
+        <div class="password-wrap">
+          <input type="password" id="confirmPassword"
+          placeholder="Confirm password" minlength="8" required>
+          <button type="button" class="show-password"
+          onclick="togglePassword('confirmPassword',this)">
+          Show
+          </button>
+        </div>
+      </div>
+
+      <button type="submit" class="btn auth-submit">
+        CREATE ACCOUNT
+      </button>
+
+      <p class="message" id="registerMessage"></p>
+
+    </form>
+
+    <p class="auth-switch">
+      Already have an account?
+      <a onclick="showLogin()">Login Here</a>
+    </p>
+
+  </div>
+
+</section>
+
+<footer>
+  &copy; 2026 POOLVO All Rights Reserved.
+</footer>
+
+<script>
+
+// Show home page
+function showHome() {
+  document.getElementById("homePage").style.display = "block";
+  document.getElementById("loginPage").classList.remove("active");
+  document.getElementById("registerPage").classList.remove("active");
+}
+
+// Show login page
+function showLogin() {
+  document.getElementById("homePage").style.display = "none";
+  document.getElementById("registerPage").classList.remove("active");
+  document.getElementById("loginPage").classList.add("active");
+  window.scrollTo(0, 0);
+}
+
+// Show registration page
+function showRegister() {
+  document.getElementById("homePage").style.display = "none";
+  document.getElementById("loginPage").classList.remove("active");
+  document.getElementById("registerPage").classList.add("active");
+  window.scrollTo(0, 0);
+}
+
+// Show or hide password
+function togglePassword(id, button) {
+  const field = document.getElementById(id);
+
+  if (field.type === "password") {
+    field.type = "text";
+    button.textContent = "Hide";
+  } else {
+    field.type = "password";
+    button.textContent = "Show";
+  }
+}
+
+// Registration form
+document.getElementById("registerForm")
+.addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const password = document.getElementById("registerPassword").value;
+  const confirm = document.getElementById("confirmPassword").value;
+  const message = document.getElementById("registerMessage");
+
+  if (password !== confirm) {
+    message.style.color = "red";
+    message.textContent = "Passwords do not match!";
+    return;
+  }
+
+  message.style.color = "#444";
+  message.textContent =
+    "Registration form is ready. Connect an authentication service to create your account.";
+});
+
+// Login form
+document.getElementById("loginForm")
+.addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  document.getElementById("loginMessage").style.color = "#444";
+  document.getElementById("loginMessage").textContent =
+    "Login form is ready. Connect an authentication service to sign in.";
+});
+
+// Forgot password
+function forgotPassword() {
+  alert("Please connect a password reset service to recover your account.");
+}
+
+</script>
 
 </body>
 </html>
+```
